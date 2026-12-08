@@ -1734,7 +1734,7 @@
         "Nécora grande: 60 g de sal por litro de agua, 7 min, agua fría.",
         "Nécora pequeña: 60 g de sal por litro de agua, 5 min, agua fría.",
         "Percebes: 70 g de sal por litro de agua, recuperar el hervor, agua ya hirviendo.",
-        "Nota: otra tarjeta de referencia da tiempos algo distintos para algunos mariscos, todos con 60 g de sal por litro salvo gamba (50 g) y percebe (70 g): camarón 0,5 min, bígaros 1,5 min, langosta mediana 20 min y langosta grande 30 min, langostino mediano 1,5 min y grande 2 min, lubricante mediano 20 min y grande 30 min, cigala grande 3 min, gamba 1 min. Comprueba cuál coincide con la fuente que sueles usar."
+        "Nota: otra tarjeta de referencia da tiempos algo distintos para algunos mariscos, todos con 60 g de sal por litro salvo gamba (50 g) y percebe (70 g): camarón 0,5 min, bígaros 1,5 min, langosta mediana 20 min y langosta grande 30 min, langostino mediano 1,5 min y grande 2 min, bogavante mediano 20 min y grande 30 min, cigala grande 3 min, gamba 1 min. Comprueba cuál coincide con la fuente que sueles usar."
       ],
       "custom": true
     },
@@ -1748,48 +1748,48 @@
       "baseServings": 2,
       "ingredients": [
         {
-          "name": "Cuarto trasero de pollo",
+          "name": "cuarto trasero de pollo",
           "amount": 1,
           "unit": ""
         },
         {
-          "name": "Vaso Vino blanco",
+          "name": "vaso Vino blanco",
           "amount": 2,
           "unit": ""
         },
         {
-          "name": "Patata",
+          "name": "patata",
           "amount": 4,
           "unit": ""
         },
         {
-          "name": "Sal",
-          "amount": 0,
-          "unit": ""
-        },
-        {
-          "name": "Pimienta",
-          "amount": 0,
-          "unit": ""
-        },
-        {
-          "name": "Cucharada de aceite",
-          "amount": 2,
-          "unit": ""
-        },
-        {
-          "name": "Ajo",
+          "name": "sal",
           "amount": 1,
-          "unit": ""
+          "unit": "pizca"
+        },
+        {
+          "name": "pimienta",
+          "amount": 1,
+          "unit": "pizca"
+        },
+        {
+          "name": "aceite",
+          "amount": 2,
+          "unit": "cda"
+        },
+        {
+          "name": "ajo",
+          "amount": 1,
+          "unit": "diente"
         }
       ],
       "steps": [
-        "Cortar las patatas, salpimentarlas y ponerlas en una bandeja con un poco de aceite ",
+        "Cortar las patatas, salpimentarlas y ponerlas en una bandeja con un poco de aceite",
         "Precalentar el horno a 220 grados",
         "Poner el cuarto trasero del pollo sobre las patatas",
-        "Cuando el horno esté caliente meter el pollo sobre las patatas e introducir la bandeja en el horno rociando vino blanco, salpimentando y poniendo aceite encima junto el ajo picado",
+        "Cuando el horno esté caliente meter el pollo sobre las patatas e introducir la bandeja en el horno rociando vino blanco, salpimentando y poniendo aceite encima junto con el ajo picado",
         "Mantener 40 minutos",
-        "Dar la vuelta al pollo y echar más vino, sal y pimienta y aceite ",
+        "Dar la vuelta al pollo y echar más vino, sal y pimienta y aceite",
         "Mantener 40 minutos hasta que esté hecho"
       ],
       "custom": true
@@ -1804,149 +1804,149 @@
       "baseServings": 2,
       "ingredients": [
         {
-          "name": "Arroz (puñados)",
+          "name": "arroz",
           "amount": 4,
-          "unit": ""
+          "unit": "puñado"
         },
         {
-          "name": "Ajos",
+          "name": "ajos",
           "amount": 1,
-          "unit": ""
+          "unit": "diente"
         },
         {
-          "name": "Pimientos",
+          "name": "pimientos",
           "amount": 2,
           "unit": ""
         },
         {
-          "name": "Cebolla ",
+          "name": "cebolla",
           "amount": 1,
           "unit": ""
         },
         {
-          "name": "Tomate",
+          "name": "tomate",
           "amount": 1,
           "unit": ""
         },
         {
-          "name": "Pulpo ",
+          "name": "pulpo",
           "amount": 1,
           "unit": ""
         },
         {
-          "name": "Gambones ",
+          "name": "gambones",
           "amount": 6,
           "unit": ""
         },
         {
-          "name": "Sal y pimienta",
+          "name": "sal y pimienta",
           "amount": 1,
-          "unit": ""
+          "unit": "pizca"
         },
         {
-          "name": "Pimentón ",
+          "name": "pimentón",
           "amount": 1,
-          "unit": ""
+          "unit": "cdta"
         }
       ],
       "steps": [
         "Pelar los gambones y reservar las cabezas y piel",
-        "En una sartén, sonreír las sobras de los gambones, espachurrando las cabezas para sacarle jugo",
-        "Meter todo lo sofrito en un cazo con agua de dejar que hierva para hacer el fumet",
+        "En una sartén, sofreír las cabezas y pieles de los gambones, espachurrando las cabezas para sacarle jugo",
+        "Meter todo lo sofrito en un cazo con agua y dejar que hierva para hacer el fumet",
         "Picar la cebolla, el ajo, los pimientos y el tomate (pelado) y ponerlo a sofreír",
         "Una vez estén pochados, echar el pimentón para que dore un poco",
-        "Echar a la sartén el arroz, dejar que poche un minutos moviendo sin parar y echar el fumet poco a poco",
+        "Echar a la sartén el arroz, dejar que poche un minuto moviendo sin parar y echar el fumet poco a poco",
         "Sellar el pulpo levemente y cortar",
-        "Cuando el arroz lleve hirviendo unos 20 minutos (revisando para echar más agua si es necesario) echar el pulpo y los gambones pelados y dejar unos 2-3 minutos hasta que la gamba de estar transparente"
+        "Cuando el arroz lleve hirviendo unos 20 minutos (revisando para echar más agua si es necesario) echar el pulpo y los gambones pelados y dejar unos 2-3 minutos hasta que la gamba deje de estar transparente"
       ],
       "custom": true
     },
     {
       "id": "fabes_canela",
       "title": "Fabes canela",
-      "category": "Cuchara",
+      "category": "Cucharas",
       "desc": "Fabes de canela con compango y patatas",
       "time": 60,
       "difficulty": "Fácil",
       "baseServings": 4,
       "ingredients": [
         {
-          "name": "Fabes de canela",
+          "name": "fabes de canela",
           "amount": 400,
-          "unit": "Gramos"
+          "unit": "g"
         },
         {
-          "name": "Compango",
+          "name": "compango",
           "amount": 1,
           "unit": ""
         },
         {
-          "name": "Patatas",
+          "name": "patatas",
           "amount": 2,
-          "unit": "Unidades"
+          "unit": ""
         }
       ],
       "steps": [
-        "Poner les fabes en remojo por 6-8 horas como mínimo ",
-        "Poner a cocer les fabes y el compango, con agua que las cubra 2 o 3 dedos. Tiempo de cocción: 45 minutos ",
-        "Pelar y escachar las patatas y añadir a les fabes. Dejar cocer durante 15-20 minutos más ",
-        "Ajustar de sal y a comer "
+        "Poner les fabes en remojo por 6-8 horas como mínimo",
+        "Poner a cocer les fabes y el compango, con agua que las cubra 2 o 3 dedos. Tiempo de cocción: 45 minutos",
+        "Pelar y escachar las patatas y añadir a les fabes. Dejar cocer durante 15-20 minutos más",
+        "Ajustar de sal y a comer"
       ],
       "custom": true
     },
     {
       "id": "cocido",
       "title": "Cocido",
-      "category": "Cuchara",
-      "desc": "Garbanzos con pollo y ternera",
+      "category": "Cucharas",
+      "desc": "Cocido de garbanzos con pollo, ternera, jamón y verduras en olla exprés.",
       "time": 30,
       "difficulty": "Fácil",
       "baseServings": 4,
       "ingredients": [
         {
-          "name": "Garbanzos",
+          "name": "garbanzos",
           "amount": 0.5,
-          "unit": "Kilos"
+          "unit": "kg"
         },
         {
-          "name": "Cuarto trasero de pollo",
+          "name": "cuarto trasero de pollo",
           "amount": 1,
           "unit": ""
         },
         {
-          "name": "Puerro",
+          "name": "puerro",
           "amount": 1,
           "unit": ""
         },
         {
-          "name": "Zanahoria",
+          "name": "zanahoria",
           "amount": 2,
           "unit": ""
         },
         {
-          "name": "Ternera",
+          "name": "ternera",
           "amount": 200,
-          "unit": "Gramos"
+          "unit": "g"
         },
         {
-          "name": "Jamón ",
+          "name": "jamón",
           "amount": 200,
-          "unit": "Gramos"
+          "unit": "g"
         },
         {
-          "name": "Hueso",
+          "name": "hueso",
           "amount": 1,
           "unit": ""
         },
         {
-          "name": "Sal",
-          "amount": 0,
-          "unit": ""
+          "name": "sal",
+          "amount": 1,
+          "unit": "pizca"
         },
         {
-          "name": "Azafrán ",
-          "amount": 0,
-          "unit": ""
+          "name": "azafrán",
+          "amount": 1,
+          "unit": "pizca"
         }
       ],
       "steps": [
@@ -2009,7 +2009,7 @@
     {
       "id": "garbanzos_espinacas_bacalao",
       "title": "Garbanzos con espinacas y bacalao",
-      "category": "Cuchara",
+      "category": "Cucharas",
       "desc": "Garbanzos cocidos con espinacas y bacalao, ligados con un majado de ajo, pan frito y huevo.",
       "time": 60,
       "difficulty": "Media",
@@ -2089,7 +2089,7 @@
     {
       "id": "bacalao_al_pilpil",
       "title": "Bacalao al pil-pil",
-      "category": "Pescado",
+      "category": "Pescados y mariscos",
       "desc": "Bacalao cocinado a fuego muy suave, ligando la salsa moviendo la cazuela en círculos.",
       "time": 30,
       "difficulty": "Media",
@@ -2128,7 +2128,7 @@
     {
       "id": "berenjenas_con_miel",
       "title": "Berenjenas con miel",
-      "category": "Vegetariano",
+      "category": "Verduras",
       "desc": "Tiras de berenjena rebozadas en una pasta de harina, fritas y rociadas con miel.",
       "time": 25,
       "difficulty": "Fácil",
@@ -2177,7 +2177,7 @@
     {
       "id": "solomillo_pedro_ximenez",
       "title": "Solomillo al Pedro Ximénez",
-      "category": "Carne",
+      "category": "Carnes",
       "desc": "Medallones de solomillo dorados con ajo y reducidos con vino Pedro Ximénez.",
       "time": 20,
       "difficulty": "Fácil",
@@ -2214,7 +2214,7 @@
     {
       "id": "pollo_a_la_cerveza",
       "title": "Pollo a la cerveza",
-      "category": "Carne",
+      "category": "Carnes",
       "desc": "Pollo cocinado con una cabeza de ajos entera, cerveza y champiñones.",
       "time": 45,
       "difficulty": "Fácil",
@@ -2262,29 +2262,29 @@
     {
       "id": "pollo_al_limon",
       "title": "Pollo al limón",
-      "category": "Carne",
-      "desc": "Pollo al limón",
+      "category": "Carnes",
+      "desc": "Cuartos traseros de pollo hechos en olla exprés con limón y patata.",
       "time": 30,
       "difficulty": "Fácil",
       "baseServings": 2,
       "ingredients": [
         {
-          "name": "Cuartos traseros de pollo",
-          "amount": 0,
+          "name": "cuartos traseros de pollo",
+          "amount": 2,
           "unit": ""
         },
         {
-          "name": "Limón ",
+          "name": "limón",
           "amount": 1,
           "unit": ""
         },
         {
-          "name": "Sal y pimienta",
-          "amount": 0,
-          "unit": ""
+          "name": "sal y pimienta",
+          "amount": 1,
+          "unit": "pizca"
         },
         {
-          "name": "Patata ",
+          "name": "patata",
           "amount": 2,
           "unit": ""
         }
